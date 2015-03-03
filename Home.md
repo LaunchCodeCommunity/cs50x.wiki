@@ -5,6 +5,7 @@ Welcome to the cs50x wiki!
 * Syllabus
 * Expectations
 * Class Format
+* Class location
 * Schedule
 * Contacts
 
