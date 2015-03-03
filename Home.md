@@ -24,7 +24,7 @@ Welcome to the cs50x wiki!
 * Github help
 * Harvard CS50x discussion resources (reddit, stackexchange, facebook, etc)
 
-##Class Resources (LUKE & BEN)##
+##Class Resources (LUKE & LUKE & BEN)##
 * Ones that pertain to the class
 
 ##Workshops##
