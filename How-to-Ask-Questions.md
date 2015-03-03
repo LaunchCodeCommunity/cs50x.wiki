@@ -6,6 +6,8 @@ But why aren't we using reddit or a normal messaging board? In following with [[
 ![](http://g.recordit.co/AHZ1ESQVkg.gif)
 [create new issue page with filled in stuff] 
 
+![](http://gfycat.com/PossibleBlackandwhiteHorsefly)
+
 ---
 
 WIP
