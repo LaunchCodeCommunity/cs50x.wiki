@@ -7,9 +7,9 @@ Welcome to the cs50x wiki!
 * Contacts
 
 ##Before You Start##
-* Edx
-* Appliance
-* Study Groups
+* Edx (BEN)
+* Appliance (MIKE)
+* Study Groups (BEN)
 
 ##Workshops##
 
