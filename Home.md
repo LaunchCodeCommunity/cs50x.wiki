@@ -1,7 +1,7 @@
 Welcome to the cs50x wiki!
 
 
-##Class Information##
+##Class Information (ZACH)##
 * Syllabus
 * Expectations
 * Minimum requirements
@@ -18,23 +18,28 @@ Welcome to the cs50x wiki!
 * Common troubleshooting
 * Study Groups (BEN)
 
-##Discussion Forum Help##
+##Discussion Forum Help (RICKY & KEGAN)##
 * How to ask questions
 * How to edit wiki
 * Github help
 * Harvard CS50x discussion resources (reddit, stackexchange, facebook, etc)
 
-##Class Resources##
+##Class Resources (LUKE & BEN)##
 * Ones that pertain to the class
 
 ##Workshops##
+* Video
+* Q & A
+* Related resources
 
 ##Problem Sets##
 ###Pset0###
+* Description
 * FAQ
 * Issues (see link [HERE](https://github.com/LaunchCodeCommunity/cs50x/issues?q=is%3Aopen+is%3Aissue+label%3Apset0))
 * Post-Mortem
 * Resources
+* Example Scratch projects
 
 ###Pset1###
 * FAQ
