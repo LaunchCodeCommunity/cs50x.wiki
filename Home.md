@@ -2,7 +2,7 @@ Welcome to the cs50x wiki!
 
 
 ##Class Information (ZACH)##
-* Syllabus
+* [[Syllabus]]
 * Expectations
 * Minimum requirements
 * Class Format
