@@ -24,6 +24,8 @@ Welcome to the cs50x wiki!
 * Github help
 * Harvard CS50x discussion resources (reddit, stackexchange, facebook, etc)
 
+##Resources##
+
 ##Workshops##
 
 ##Problem Sets##
