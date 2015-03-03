@@ -2,12 +2,14 @@ So you have a question, but can't find an answer anywhere? You should file a [ne
 
 But why aren't we using reddit or a normal messaging board? In following with [[The Github Experience]], this class is in itself an open source project. So any questions that you have may be a result of missing information or organization that should be fixed. That means that every issue filed is helping develop our Launchcode community! 
 
-[screen cap of issues home page]
+[base gif]
 ![](http://g.recordit.co/AHZ1ESQVkg.gif)
-[create new issue page with filled in stuff] 
-
+[gfycat gif] 
+![](http://zippy.gfycat.com/PossibleBlackandwhiteHorsefly.gif)
+[gfycat html5]
 ![](http://gfycat.com/PossibleBlackandwhiteHorsefly)
-
+[gfycat iframe]
+<iframe src="http://gfycat.com/ifr/PossibleBlackandwhiteHorsefly" frameborder="0" scrolling="no" width="1040" height="730" style="-webkit-backface-visibility: hidden;-webkit-transform: scale(1);" ></iframe>
 ---
 
 WIP
