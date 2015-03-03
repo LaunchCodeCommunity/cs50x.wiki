@@ -19,7 +19,7 @@ Welcome to the cs50x wiki!
 * Study Groups (BEN)
 
 ##Discussion Forum Help (RICKY & KEGAN)##
-* How to ask questions
+* [[How to Ask Questions]]
 * How to edit wiki
 * Github help
 * Harvard CS50x discussion resources (reddit, stackexchange, facebook, etc)
