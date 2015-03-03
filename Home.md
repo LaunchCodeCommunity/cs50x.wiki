@@ -12,8 +12,9 @@ Welcome to the cs50x wiki!
 * Why am I taking this class?
 
 ##Before You Start##
-* Edx (BEN)
+* edX.org(BEN)
 * LaunchCode (ZACH)
+* Github
 * Appliance (MIKE)
 * Common troubleshooting
 * Study Groups (BEN)
