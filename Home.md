@@ -6,3 +6,8 @@ Welcome to the cs50x wiki!
 * Schedule
 * Contacts
 
+##Before You Start##
+* Edx
+* Appliance
+* Study Groups
+
