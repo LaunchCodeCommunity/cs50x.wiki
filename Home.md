@@ -9,6 +9,7 @@ Welcome to the cs50x wiki!
 
 ##Before You Start##
 * Edx (BEN)
+* LaunchCode (ZACH)
 * Appliance (MIKE)
 * Common troubleshooting
 * Study Groups (BEN)
