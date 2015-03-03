@@ -4,10 +4,12 @@ Welcome to the cs50x wiki!
 ##Class Information##
 * Syllabus
 * Expectations
+* Minimum requirements
 * Class Format
 * Class location
 * Schedule
 * Contacts
+* Why am I taking this class?
 
 ##Before You Start##
 * Edx (BEN)
