@@ -24,6 +24,7 @@ Welcome to the cs50x wiki!
 ##Problem Sets##
 ###Pset0###
 * FAQ
+* Issues (see link [HERE](https://github.com/LaunchCodeCommunity/cs50x/issues?q=is%3Aopen+is%3Aissue+label%3Apset0))
 * Post-Mortem
 
 ###Pset1###
