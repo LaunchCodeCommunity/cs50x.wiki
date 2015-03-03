@@ -14,7 +14,7 @@ Welcome to the cs50x wiki!
 ##Before You Start##
 * edX.org(BEN)
 * LaunchCode (ZACH)
-* Github
+* [[The Github Experience]]
 * Appliance (MIKE)
 * Common troubleshooting
 * Study Groups (BEN)
