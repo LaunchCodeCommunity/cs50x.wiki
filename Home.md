@@ -10,6 +10,7 @@ Welcome to the cs50x wiki!
 ##Before You Start##
 * Edx (BEN)
 * Appliance (MIKE)
+* Common troubleshooting
 * Study Groups (BEN)
 
 ##Discussion Forum Help##
@@ -26,5 +27,25 @@ Welcome to the cs50x wiki!
 * Post-Mortem
 
 ###Pset1###
+* FAQ
+* Post-Mortem
+
+###Pset2###
+* FAQ
+* Post-Mortem
+
+###Pset3###
+* FAQ
+* Post-Mortem
+
+###Pset4###
+* FAQ
+* Post-Mortem
+
+###Pset5###
+* FAQ
+* Post-Mortem
+
+###Pset6###
 * FAQ
 * Post-Mortem
