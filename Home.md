@@ -2,7 +2,7 @@ Welcome to the cs50x wiki!
 
 
 ##Class Information (ZACH)##
-[[###Course Guide###]]
+[###Course Guide###](https://github.com/LaunchCodeCommunity/cs50x/wiki/Course-Guide)
 * Syllabus
 * Expectations
 * Why am I taking this class?
