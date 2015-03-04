@@ -15,6 +15,7 @@ Welcome to the cs50x wiki!
 * Contacts
 
 ##Before You Start##
+###[[Who is involved?]]###
 * edX.org(BEN)
 * LaunchCode (ZACH)
 * [[The Github Experience]]
