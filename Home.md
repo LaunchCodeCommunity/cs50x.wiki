@@ -2,14 +2,17 @@ Welcome to the cs50x wiki!
 
 
 ##Class Information (ZACH)##
-* [[Syllabus]]
+###Course Guide###
+* Syllabus
 * Expectations
-* Minimum requirements
-* Class Format
+* Why am I taking this class?
+
+###Logistics###
 * Class location
 * Schedule
+* Minimum requirements
+* Class Format
 * Contacts
-* Why am I taking this class?
 
 ##Before You Start##
 * edX.org(BEN)
