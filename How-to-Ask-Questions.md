@@ -10,7 +10,7 @@ Now for how to ask a good question! And for how to categorize them so that they 
 
 ## Asking Good Questions
 
-I good question (and a good bug report) contains some key elements:
+A good question (and a good bug report) contains some key elements:
 
 1. Summary 
 2. Steps to Reproduce (Environment) 
