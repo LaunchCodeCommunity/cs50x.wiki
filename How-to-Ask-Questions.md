@@ -18,6 +18,8 @@ A good question (and a good bug report) contains some key elements:
 4. Expected Output
 5. Code Samples
 
+Example: "I am working on Caesar’s Cipher in pset2. I am on the part where I am ."
+
 
 ## Categorizing your Questions
 
