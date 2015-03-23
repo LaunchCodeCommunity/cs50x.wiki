@@ -18,7 +18,10 @@ A good question (and a good bug report) contains some key elements:
 4. Expected Output
 5. Code Samples
 
+
 ## Categorizing your Questions
+
+
 
 ## Improving the LaunchCodeCommunity
 
