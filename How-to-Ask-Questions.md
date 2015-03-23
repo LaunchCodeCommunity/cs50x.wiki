@@ -18,8 +18,15 @@ A good question (and a good bug report) contains some key elements:
 4. Expected Output
 5. Code Samples
 
-Example: "I am working on Caesar’s Cipher in pset2. I am on the part where I am ."
+Example: "I am working on Caesar’s Cipher in pset2. I am on the part where I am incrementing the value of a letter, but I am getting weird symbols for certain letters.
 
+My input when I run the program is: ____
+
+Here is a snippet of my code: 
+[example code]
+
+I expect to get the encoded letter. In the case of __ -> __
+"
 
 ## Categorizing your Questions
 
